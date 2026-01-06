@@ -2,6 +2,8 @@
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/26711de1-59a8-4cf3-85d5-21bc3ba6ab05/deploy-status)](https://app.netlify.com/projects/inv-music/deploys)
 
+**[Live Demo](https://visualize.invisible.ch)**
+
 A real-time audio visualizer that transforms microphone input into stunning 3D visuals. Built with Three.js and TypeScript.
 
 ## Features
