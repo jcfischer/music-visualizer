@@ -1,0 +1,27 @@
+[
+  {
+    "id": "F-1",
+    "name": "Core Foundation",
+    "description": "Basic project setup and structure",
+    "dependencies": [],
+    "priority": 1
+  },
+  {
+    "id": "F-2",
+    "name": "Main Feature",
+    "description": "Primary functionality for music-visualizer",
+    "dependencies": [
+      "F-1"
+    ],
+    "priority": 2
+  },
+  {
+    "id": "F-3",
+    "name": "User Interface",
+    "description": "UI components and user interaction",
+    "dependencies": [
+      "F-1"
+    ],
+    "priority": 3
+  }
+]
